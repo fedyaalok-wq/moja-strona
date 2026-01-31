@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Moja strona</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>Witaj na mojej stronie</h1>
+    <p>To jest strona html i css</p>
+    <button class="main-btn">Dowiedz się więcej</button>
+  </header>
+
+  <nav class="nav">
+    <a href="#home">STRONA GŁÓWNA</a>
+    <a href="#about">O MNIE</a>
+    <a href="#services">USŁUGI</a>
+    <a href="#gallery">GALERIA</a>
+    <a href="#contact">KONTAKT</a>
+  </nav>
+
+  <main class="content">
+
+    <section class="card" id="home">
+      <h2>STRONA GŁÓWNA.</h2>
+      <p>
+        Witaj. To jest przykładowa strona którą napisałem sam za pomocą css i html
+        Możesz ją edytować jak chcesz
+      </p>
+      <p>
+        Strona nie zawiera obrazków, tylko tekst.
+      </p>
+    </section>
+
+    <section class="card" id="about">
+      <h2>O mnie</h2>
+      <p>
+        Mam na imię Fiodor 
+        Interesuję się programowaniem i grafiką komputerową.
+      </p>
+      <ul>
+        <li>HTML – struktura strony</li>
+        <li>CSS – wygląd strony</li>
+        <li>JavaScript – wkrótce</li>
+      </ul>
+    </section>
+
+    <section class="card" id="services">
+      <h2>Usługi</h2>
+      
+      <ol>
+        <li>Projekt strony</li>
+        <li>Układ HTML</li>
+        <li>Stylowanie CSS</li>
+        <li>Poprawki i testy</li>
+      </ol>
+    </section>
+
+    <section class="card" id="gallery">
+      <h2>Galeria</h2>
+      <p>Tutaj w przyszłości możesz dodać zdjęcia </p>
+      <div class="gallery-box">
+        <div class="box"> zdjęcie 1</div>
+        <div class="box"> zdjęcie 2</div>
+        <div class="box">zdjęcie 3</div>
+      </div>
+    </section>
+
+    <section class="card" id="contact">
+      <h2>Kontakt</h2>
+      <p>Skontaktuj się ze mną przez forum poniżej:</p>
+      <form class="form">
+        <input type="text" placeholder="Twoje imię">
+        <input type="email" placeholder="Twój email">
+        <textarea placeholder="Twoja wiadomość"></textarea>
+        <button type="submit">Wyślij</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Moja strona XD.</p>
+  </footer>
+
+</body>
+</html>
